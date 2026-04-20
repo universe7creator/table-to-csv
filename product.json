@@ -1,0 +1,17 @@
+{
+  "name": "HTML Table to CSV",
+  "slug": "table-to-csv",
+  "tagline": "Extract and convert HTML tables to CSV or Excel instantly. Perfect for web scraping and data extraction.",
+  "description": "Extract and convert HTML tables to CSV or Excel instantly. Perfect for web scraping and data extraction.",
+  "price": "9",
+  "features": [],
+  "tech_stack": "Vercel + Node.js",
+  "status": "building",
+  "vercel_url": null,
+  "github_url": null,
+  "lemonsqueezy_checkout_url": null,
+  "lemonsqueezy_product_id": null,
+  "webhook_url": null,
+  "created_cycle": null,
+  "deployed_cycle": null
+}

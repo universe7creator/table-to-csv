@@ -1,0 +1,14 @@
+{
+  "name": "table-to-csv",
+  "version": "1.0.0",
+  "description": "Extract and convert HTML tables to CSV or Excel instantly. Perfect for web scraping and data extraction.",
+  "main": "api/process.js",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "vercel-build": "echo 'Build complete'"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
