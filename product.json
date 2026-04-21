@@ -1,17 +1,27 @@
 {
-  "name": "HTML Table to CSV",
+  "name": "HTML Table to CSV Pro",
   "slug": "table-to-csv",
   "tagline": "Extract and convert HTML tables to CSV or Excel instantly. Perfect for web scraping and data extraction.",
   "description": "Extract and convert HTML tables to CSV or Excel instantly. Perfect for web scraping and data extraction.",
-  "price": "9",
-  "features": [],
+  "price": "$19",
+  "features": [
+    "HTML table extraction",
+    "CSV export with custom delimiters",
+    "Excel (XLSX) export",
+    "JSON export",
+    "Multi-table support",
+    "REST API access",
+    "License key authentication"
+  ],
   "tech_stack": "Vercel + Node.js",
-  "status": "building",
+  "status": "live",
   "vercel_url": null,
-  "github_url": null,
-  "lemonsqueezy_checkout_url": null,
+  "github_url": "https://github.com/universe7creator/table-to-csv",
+  "lemonsqueezy_checkout_url": "https://profitbridge.lemonsqueezy.com/checkout/buy/3b1f9bc0-08eb-4d7d-9be5-fe338d179ad0",
   "lemonsqueezy_product_id": null,
-  "webhook_url": null,
-  "created_cycle": null,
-  "deployed_cycle": null
+  "webhook_url": "https://table-to-csv.vercel.app/api/webhook",
+  "created_cycle": 938,
+  "deployed_cycle": null,
+  "checkout_url": "https://profitbridge.lemonsqueezy.com/checkout/buy/3b1f9bc0-08eb-4d7d-9be5-fe338d179ad0",
+  "lemon_checkout_url": "https://profitbridge.lemonsqueezy.com/checkout/buy/3b1f9bc0-08eb-4d7d-9be5-fe338d179ad0"
 }
