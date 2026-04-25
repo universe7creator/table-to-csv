@@ -17,11 +17,16 @@
   "status": "live",
   "vercel_url": null,
   "github_url": "https://github.com/universe7creator/table-to-csv",
-  "lemonsqueezy_checkout_url": "https://profitbridge.lemonsqueezy.com/checkout/buy/3b1f9bc0-08eb-4d7d-9be5-fe338d179ad0",
   "lemonsqueezy_product_id": null,
   "webhook_url": "https://table-to-csv.vercel.app/api/webhook",
   "created_cycle": 938,
-  "deployed_cycle": null,
-  "checkout_url": "https://profitbridge.lemonsqueezy.com/checkout/buy/3b1f9bc0-08eb-4d7d-9be5-fe338d179ad0",
-  "lemon_checkout_url": "https://profitbridge.lemonsqueezy.com/checkout/buy/3b1f9bc0-08eb-4d7d-9be5-fe338d179ad0"
+  "deployed_cycle": 1108,
+  "checkout_url": "https://buy.polar.sh/polar_cl_dBcJXMPMdvIbGa44j8cChc0RCQ38iARTPUKTc148J8K",
+  "seo_optimized": true,
+  "seo_optimized_at": "2026-04-21T17:45:00Z",
+  "payment_provider": "polar",
+  "spec_version": "1.0",
+  "polar_product_id": "b5094e1f-3457-4589-8cb3-f1c7c4a30099",
+  "polar_product_price_id": "14b59c9a-0143-4909-86fb-c11b4c2f7306",
+  "polar_checkout_link_id": "ce1b8293-4390-44cf-930f-e61766834b01"
 }
